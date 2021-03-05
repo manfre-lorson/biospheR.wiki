@@ -2,7 +2,7 @@
 Darstellung der Datenstruktur für das gesamte Biosphärenreservat Rhön
 
 
-### Geodata organisation:
+### Geodaten Organisation:
 Die Organisation der Geodaten erfolgt nach der *[Inspire](https://inspire.ec.europa.eu/Themes/Data-Specifications/2892)*-Richtlinie in 3 Annexe mit den unten aufgelisteten Unterordnern<br>
 Namen in Blau sind links auf Wiki-Unterseiten, mit den schon gefundenen Daten. 
 
