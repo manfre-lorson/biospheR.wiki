@@ -9,6 +9,7 @@ Unterordner in Bold sind schon erstellt und erste Datensätze sind vorhanden.
 **Allgemein**<br>
 Wenn Rasterdaten in Kacheln (Tiles) vorliegen, gibt es in dem Ordner eine .shp Datei mit den Namen der Tiles (als Polygone). Daneben gibt es, wenn es möglich ist, ein .vrt mit.ovr vor, was es erlaubt alle Daten auf einmal im GIS zu öffnen. 
 
+---
 **Geodata**<br>
 &nbsp;&nbsp;&nbsp;&nbsp; |<br>
 &nbsp;&nbsp;&nbsp;&nbsp; |-- **Annex1**<br>
@@ -20,7 +21,7 @@ Wenn Rasterdaten in Kacheln (Tiles) vorliegen, gibt es in dem Ordner eine .shp D
 &nbsp;&nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |-- Geographical grid systems<br>
 &nbsp;&nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |-- Geograhical names<br>
 &nbsp;&nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |-- Hydrography<br>
-&nbsp;&nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |-- **Protected sites**<br>
+&nbsp;&nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |-- Protected sites<br>
 &nbsp;&nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |-- Transport networks<br>
 &nbsp;&nbsp;&nbsp;&nbsp; |<br>
 &nbsp;&nbsp;&nbsp;&nbsp; |-- **Annex2**<br>
@@ -54,3 +55,5 @@ Wenn Rasterdaten in Kacheln (Tiles) vorliegen, gibt es in dem Ordner eine .shp D
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |-- Species distribution<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |-- Statistical units<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |-- Utility and governmental services<br>
+
+---
