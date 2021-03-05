@@ -6,6 +6,9 @@ Darstellung der Datenstruktur für das gesamte Biosphärenreservat Rhön
 Die Organisation der Geodaten erfolgt nach der *[Inspire](https://inspire.ec.europa.eu/Themes/Data-Specifications/2892)*-Richtlinie in 3 Annexe mit den unten aufgelisteten Unterordnern<br>
 Unterordner in Bold sind schon erstellt und erste Datensätze sind vorhanden. 
 
+**Allgemein**<br>
+Wenn Rasterdaten in Kacheln (Tiles) vorliegen, gibt es in dem Ordner eine .shp Datei mit den Namen der Tiles (als Polygone). Daneben gibt es, wenn es möglich ist, ein .vrt mit.ovr vor, was es erlaubt alle Daten auf einmal im GIS zu öffnen. 
+
 **Geodata**<br>
 &nbsp;&nbsp;&nbsp;&nbsp; |<br>
 &nbsp;&nbsp;&nbsp;&nbsp; |-- **Annex1**<br>
