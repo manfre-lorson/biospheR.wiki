@@ -29,7 +29,7 @@ Wenn Rasterdaten in Kacheln (Tiles) vorliegen, gibt es in dem Ordner eine .shp D
 &nbsp;&nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |-- 
 *[Elevation](https://github.com/manfre-lorson/biospheR/wiki/Annex2-Elevation)* <br>
 &nbsp;&nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |-- Geology<br>
-&nbsp;&nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |-- Land_cover<br>
+&nbsp;&nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |-- *[Land_cover](https://github.com/manfre-lorson/biospheR/wiki/Annex2-Land_cover)*<br>
 &nbsp;&nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |-- 
 *[Orthoimagery](https://github.com/manfre-lorson/biospheR/wiki/Annex2-Orthoimagery)* <br>
 &nbsp;&nbsp;&nbsp;&nbsp; |<br>
