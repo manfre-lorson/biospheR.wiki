@@ -1,7 +1,41 @@
-## Datamanagement BR Rhön!
-Darstellung der Datenstruktur für das gesamte Biosphärenreservat Rhön
+# Datamanagement UBrR Rhön
+
+## AG-Datenmanagement
+Die länderübergreifende Arbeitsgruppe Datenmanagement hat es sich zur Aufgabe gemacht alle vorhandenen (Geo-, Monitoring-) Daten für das UNESCO Biosphärenreservat Rhön zusammenzutragen, aufzubereiten, zu vereinheitlichen und zur Verfügung zu stellen, sowie die assoziierten Metadaten zu erfassen und zu pflegen.
+
+### Aufgaben:
++ Datenstrukturierung 
+   + Ordnerstruktur 
+   + Dateistruktur
+   + Dateiformate
++ Datenakquise
++ Datenaufbereitung
+   + einheitliches Koordinatensystem: ETRS89 UTM Zone 32N (EPSG:25832)
+   + Maschinenlesbarkeit
++ Datenverarbeitung 
+   + Automatisierung
++ Datenaustausch
+  + Intern
+  + Extern
++ Metadaten 
+  + einheitlichen Metadaten Katalog erstellen
+  + Erfassung
+  + Pflege
++ Zusammenarbeit (automatisiert) 
+---
+### Kontakten des Kernteams 
+Name|Verwaltungsstelle|Kommentar
+---|---|---
+Florian Wolf|Thüringen|Leitung
+Doris Pokorny|Bayern| 
+Tobias Gerlach |Bayern|
+Karola Marbach|Thüringen|
+Jonas Thielen|Hessen|
 
 
+
+---
+---
 ### Geodaten Organisation:
 Die Organisation der Geodaten erfolgt nach der *[Inspire](https://inspire.ec.europa.eu/Themes/Data-Specifications/2892)*-Richtlinie in 3 Annexe mit den unten aufgelisteten Unterordnern<br>
 Namen in Blau sind links auf Wiki-Unterseiten, mit den schon gefundenen Daten. 
