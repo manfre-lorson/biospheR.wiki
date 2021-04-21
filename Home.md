@@ -1,7 +1,7 @@
 # Datamanagement UBrR Rhön
 
 ## AG-Datenmanagement
-Die länderübergreifende Arbeitsgruppe Datenmanagement hat es sich zur Aufgabe gemacht alle vorhandenen (Geo-, Monitoring-) Daten für das UNESCO Biosphärenreservat Rhön zusammenzutragen, aufzubereiten, zu vereinheitlichen und zur Verfügung zu stellen, sowie die assoziierten Metadaten zu erfassen und zu pflegen.
+Zentrale Aufgabe der länderübergreifenden Arbeitsgruppe Datenmanagement ist es, alle vorhandenen (Geo-, Monitoring-) Daten für das UNESCO-Biosphärenreservat Rhön zusammenzutragen, aufzubereiten, länderübergreifend zu vereinheitlichen und deren assoziierte Metadaten zu pflegen. Die gewonnenen Daten, Fakten und Indikatoren werden für (praxisorientierte) Forschung und Berichtserstattung verwendet, dienen aber auch als Grundlage für akteursbezogenes Projektmanagement und Bildung für nachhaltige Entwicklung.
 
 ### Aufgaben:
 + Datenstrukturierung 
@@ -13,6 +13,8 @@ Die länderübergreifende Arbeitsgruppe Datenmanagement hat es sich zur Aufgabe 
    + einheitliches Koordinatensystem: ETRS89 UTM Zone 32N (EPSG:25832)
    + Maschinenlesbarkeit
 + Datenverarbeitung 
+   + Kartografie
+   + Statistik
    + Automatisierung
 + Datenaustausch
   + Intern
@@ -21,16 +23,18 @@ Die länderübergreifende Arbeitsgruppe Datenmanagement hat es sich zur Aufgabe 
   + einheitlichen Metadaten Katalog erstellen
   + Erfassung
   + Pflege
-+ Zusammenarbeit (automatisiert) 
++ Zusammenarbeit persönlich und automatisiert
 ---
 ### Kontakten des Kernteams 
 Name|Verwaltungsstelle|Kommentar
 ---|---|---
-Florian Wolf|Thüringen|Leitung
-Doris Pokorny|Bayern| 
+Florian Wolf|Länderübergreifend (Thüringen)|Leitung
+Doris Pokorny|Bayern| stv. Leitung
 Tobias Gerlach |Bayern|
 Karola Marbach|Thüringen|
+Pauline Riebe|Länderübergreifend|
 Jonas Thielen|Hessen|
+Katharina Thümer|Hessen|
 
 
 
